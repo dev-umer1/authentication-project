@@ -1,0 +1,35 @@
+@media screen and (max-width: 520px) and (min-width: 319px){
+    .sign-system{
+        flex-direction: column;
+    }
+    .left-content{
+        padding: 40px;
+    }
+    .left-footer{
+        display: none;
+    }
+    .left-login{
+        height: 424px;
+    }
+    .left-login-item-3 {
+        padding-bottom: 20px;
+    }
+    .right-login{
+        /* width: 240px; */
+        padding: 40px;
+    }
+    /* input{
+        width: 92%;
+    } */
+    .right-login-btn-1{
+        padding-left: 84px;
+        padding-right: 84px;
+    }
+    .right-login-btn-2{
+        padding-left: 57px;
+        padding-right: 57px;
+    }
+    .mobile-only{
+        display: block;
+    }
+}
