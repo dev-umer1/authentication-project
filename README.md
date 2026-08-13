@@ -27,31 +27,32 @@ This project includes complete user flows like login, signup, forgot password, a
 ## 📂 Project Structure
 
 authentication-project/
-│── login_page/
+│
+├── login_page/
 │   ├── assets/
 │   ├── index.html
 │   ├── style.css
 │   └── responsive.css
 │
-│── sign_up_page/
+├── sign_up_page/
 │   ├── assets/
 │   ├── index.html
 │   ├── style.css
 │   └── responsive.css
 │
-│── forget_password/
+├── forget_password/
 │   ├── assets/
 │   ├── index.html
 │   ├── style.css
 │   └── responsive.css
 │
-│── reset_password/
+├── reset_password/
 │   ├── assets/
 │   ├── index.html
 │   ├── style.css
 │   └── responsive.css
 │
-│── README.md
+└── README.md
 
 ---
 
